@@ -15,7 +15,7 @@ dependencies:
   country_picker: ^2.0.28
   # 暖色デザイン用フォント（Shippori Mincho / Zen Kaku Gothic New / Roboto）
   google_fonts: ^9.0.0
-  material_ui: ^1.12.0
+  material_ui: ^1.13.0
   cupertino_ui: ^1.1.8
 
 dev_dependencies:
